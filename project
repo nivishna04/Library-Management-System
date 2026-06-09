@@ -1,0 +1,64 @@
+Project Title
+
+Library Management System
+
+Problem Statement
+
+Managing library records manually is time-consuming and prone to errors. Tracking books, student information, issue dates, return dates, and fines can become difficult as the number of books and users increases. A computerized Library Management System helps automate these tasks, improving efficiency, accuracy, and accessibility.
+
+Objectives
+To automate library operations.
+To manage book records efficiently.
+To maintain student/member information.
+To track book issue and return activities.
+To reduce manual work and record-keeping errors.
+To provide quick search and availability checking of books.
+
+
+Modules
+1. User Management
+Student registration
+Login and authentication
+User profile management
+2. Book Management
+Add new books
+Update book details
+Delete books
+Search books
+3. Issue & Return Management
+Issue books to users
+Return books
+Calculate overdue fines
+4. Notification Module
+Email reminders for due dates
+Book return notifications
+5. Barcode Management
+Generate barcode for books
+Scan barcode during issue and return
+6. Reports Module
+Available books report
+Issued books report
+Fine report
+
+Database Tables
+
+Table Name	Description
+Users	        Stores student/member details
+Books	        Stores book information
+Authors	        Stores author details
+
+Categories	Stores book categories
+Issues	        Stores issued book records
+Returns	        Stores returned book records
+Fines	        Stores fine details
+Notifications	Stores email notification records
+Technologies Used
+Component	Technology
+Front End	HTML, CSS, Bootstrap, JavaScript
+Back End	Java (Spring Boot)
+Database	MySQL
+IDE	VS Code / IntelliJ IDEA
+
+Expected Outcome
+
+The system provides an efficient way to manage library activities, reduce paperwork, improve record accuracy, and enhance the user experience through automation, barcode support, and email notifications.
